@@ -9,6 +9,6 @@
 如有需要可以自行添加其他汉化者的汉化使用。
 
 在1.1.3版本后，应该直接在游戏中切换中文就可以看到我们的汉化内容了。
-![1.1.3/1.2.0 update?](https://imgur.com/mo4lsBU)
+https://imgur.com/mo4lsBU
 
 
